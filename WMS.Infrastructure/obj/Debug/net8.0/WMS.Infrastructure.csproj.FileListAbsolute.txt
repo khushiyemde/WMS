@@ -1,0 +1,17 @@
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Infrastructure.deps.json
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Infrastructure.runtimeconfig.json
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Infrastructure.dll
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Infrastructure.pdb
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Domain.dll
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Domain.pdb
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.AssemblyInfo.cs
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infr.677E6FEF.Up2Date
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.dll
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\refint\WMS.Infrastructure.dll
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.pdb
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.genruntimeconfig.cache
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\ref\WMS.Infrastructure.dll
