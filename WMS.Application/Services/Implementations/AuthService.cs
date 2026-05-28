@@ -16,11 +16,16 @@ namespace WMS.Application.Services.Implementations
     {
         private readonly IUserLoginRepository _userLoginRepository;
         private readonly IConfiguration _configuration;
+        private readonly IAuditLogService _auditLogService;  // ← added
 
-        public AuthService(IUserLoginRepository userLoginRepository, IConfiguration configuration)
+        public AuthService(
+            IUserLoginRepository userLoginRepository,
+            IConfiguration configuration,
+            IAuditLogService auditLogService)  // ← added
         {
             _userLoginRepository = userLoginRepository;
             _configuration = configuration;
+            _auditLogService = auditLogService;  // ← added
         }
 
         public async Task<LoginResponseDTO> LoginAsync(LoginDTO dto)
@@ -36,6 +41,8 @@ namespace WMS.Application.Services.Implementations
             await _userLoginRepository.UpdateAsync(user);
 
             var token = GenerateJwtToken(user);
+
+            await _auditLogService.LogAsync("UserLogin", user.UserId, "Login", user.UserId);  // ← added
 
             return new LoginResponseDTO
             {
@@ -72,7 +79,7 @@ namespace WMS.Application.Services.Implementations
             var jwtIssuer = _configuration["Jwt:Issuer"];
             var jwtAudience = _configuration["Jwt:Audience"];
 
-            var securityKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtKey));
+            var securityKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtKey!));
             var credentials = new SigningCredentials(securityKey, SecurityAlgorithms.HmacSha256);
 
             var claims = new[]

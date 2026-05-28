@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\WMS.API",
+    "\\WMS.Application",
+    "\\WMS.Application\\DTOs",
+    "\\WMS.Application\\Services",
+    "\\WMS.Application\\Services\\Implementations",
+    "\\WMS.Application\\Services\\Interfaces",
+    "\\WMS.Domain",
+    "\\WMS.Infrastructure"
+  ],
+  "PreviewInSolutionExplorer": false
+}

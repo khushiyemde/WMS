@@ -1,0 +1,17 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+:root {
+  --ink-black:     #0d1b2a;
+  --prussian-blue: #1b263b;
+  --dusk-blue:     #415a77;
+  --dusty-denim:   #778da9;
+  --alabaster:     #e0e1dd;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Roboto, sans-serif; background: var(--alabaster); }
+
+.mat-toolbar.mat-primary {
+  background: var(--prussian-blue) !important;
+  color: var(--alabaster) !important;
+}

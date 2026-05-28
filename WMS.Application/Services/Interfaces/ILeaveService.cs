@@ -8,7 +8,7 @@ namespace WMS.Application.Services.Interfaces
     {
         Task<LeaveDTO> ApplyLeaveAsync(ApplyLeaveDTO dto);
         Task<LeaveDTO> ApproveRejectLeaveAsync(ApproveLeaveDTO dto);
-        Task<bool> CancelLeaveAsync(int leaveId);
+        Task<bool> CancelLeaveAsync(int leaveId, int cancelledBy = 0);
         Task<IEnumerable<LeaveDTO>> GetByEmployeeIdAsync(int empId);
         Task<IEnumerable<LeaveDTO>> GetPendingLeavesAsync();
     }

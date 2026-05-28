@@ -2,6 +2,7 @@ using AutoMapper;
 using Moq;
 using WMS.Application.DTOs;
 using WMS.Application.Services.Implementations;
+using WMS.Application.Services.Interfaces;
 using WMS.Domain.Entities;
 using WMS.Domain.Interfaces;
 using Xunit;
@@ -12,6 +13,7 @@ namespace WMS.Tests
     {
         private readonly Mock<IEmployeeRepository> _mockRepo;
         private readonly Mock<IUserLoginRepository> _mockUserRepo;
+        private readonly Mock<IAuditLogService> _mockAuditLog;
         private readonly Mock<IMapper> _mockMapper;
         private readonly EmployeeService _service;
 
@@ -19,8 +21,13 @@ namespace WMS.Tests
         {
             _mockRepo = new Mock<IEmployeeRepository>();
             _mockUserRepo = new Mock<IUserLoginRepository>();
+            _mockAuditLog = new Mock<IAuditLogService>();
             _mockMapper = new Mock<IMapper>();
-            _service = new EmployeeService(_mockRepo.Object, _mockUserRepo.Object, _mockMapper.Object);
+            _service = new EmployeeService(
+                _mockRepo.Object,
+                _mockUserRepo.Object,
+                _mockAuditLog.Object,
+                _mockMapper.Object);
         }
 
         [Fact]
@@ -92,8 +99,11 @@ namespace WMS.Tests
             _mockMapper.Setup(m => m.Map<EmployeeDTO>(employee)).Returns(employeeDTO);
             _mockUserRepo.Setup(r => r.GetByUsernameAsync("john.doe")).ReturnsAsync((UserLogin)null);
             _mockUserRepo.Setup(r => r.AddAsync(It.IsAny<UserLogin>())).ReturnsAsync(new UserLogin());
+            _mockAuditLog
+                .Setup(a => a.LogAsync(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<string>(), It.IsAny<int>()))
+                .Returns(Task.CompletedTask);
 
-            var result = await _service.CreateEmployeeAsync(createDTO);
+            var result = await _service.CreateEmployeeAsync(createDTO, 1);
 
             Assert.NotNull(result);
             Assert.Equal("John", result.FirstName);
@@ -103,8 +113,11 @@ namespace WMS.Tests
         public async Task DeleteEmployee_ReturnsTrue_WhenExists()
         {
             _mockRepo.Setup(r => r.DeleteAsync(1)).ReturnsAsync(true);
+            _mockAuditLog
+                .Setup(a => a.LogAsync(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<string>(), It.IsAny<int>()))
+                .Returns(Task.CompletedTask);
 
-            var result = await _service.DeleteEmployeeAsync(1);
+            var result = await _service.DeleteEmployeeAsync(1, 1);
 
             Assert.True(result);
         }
@@ -114,7 +127,7 @@ namespace WMS.Tests
         {
             _mockRepo.Setup(r => r.DeleteAsync(999)).ReturnsAsync(false);
 
-            var result = await _service.DeleteEmployeeAsync(999);
+            var result = await _service.DeleteEmployeeAsync(999, 1);
 
             Assert.False(result);
         }

@@ -28,5 +28,12 @@ namespace WMS.Infrastructure.Repositories
                 .Where(l => l.Status == "Pending")
                 .ToListAsync();
         }
+        public override async Task<IEnumerable<LeaveRequest>> GetAllAsync()
+        {
+            return await _context.LeaveRequests
+                .Include(l => l.Employee)
+                    .ThenInclude(e => e.Department)
+                .ToListAsync();
+        }
     }
 }

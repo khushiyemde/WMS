@@ -1,6 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.Threading.Tasks;
 using AutoMapper;
 using WMS.Application.DTOs;
 using WMS.Application.Services.Interfaces;
@@ -12,11 +9,16 @@ namespace WMS.Application.Services.Implementations
     public class LeaveService : ILeaveService
     {
         private readonly ILeaveRepository _leaveRepository;
+        private readonly IAuditLogService _auditLogService;
         private readonly IMapper _mapper;
 
-        public LeaveService(ILeaveRepository leaveRepository, IMapper mapper)
+        public LeaveService(
+            ILeaveRepository leaveRepository,
+            IAuditLogService auditLogService,
+            IMapper mapper)
         {
             _leaveRepository = leaveRepository;
+            _auditLogService = auditLogService;
             _mapper = mapper;
         }
 
@@ -26,42 +28,43 @@ namespace WMS.Application.Services.Implementations
             leave.Status = "Pending";
             leave.AppliedOn = DateTime.Now;
             var created = await _leaveRepository.AddAsync(leave);
+            await _auditLogService.LogAsync("Leave", created.LeaveId, "Apply", dto.EmpId);
             return _mapper.Map<LeaveDTO>(created);
         }
 
         public async Task<LeaveDTO> ApproveRejectLeaveAsync(ApproveLeaveDTO dto)
         {
-            var leave = await _leaveRepository.GetByIdAsync(dto.LeaveId);
-            if (leave == null)
-                throw new Exception("Leave request not found");
+            var leave = await _leaveRepository.GetByIdAsync(dto.LeaveId)
+                ?? throw new Exception("Leave request not found");
 
             leave.Status = dto.Status;
             leave.ApprovedBy = dto.ApprovedBy;
             leave.ApprovedOn = DateTime.Now;
 
             var updated = await _leaveRepository.UpdateAsync(leave);
+            await _auditLogService.LogAsync(
+                "Leave", leave.LeaveId,
+                dto.Status == "Approved" ? "Approve" : "Reject",
+                dto.ApprovedBy);
             return _mapper.Map<LeaveDTO>(updated);
         }
 
-        public async Task<bool> CancelLeaveAsync(int leaveId)
+        public async Task<bool> CancelLeaveAsync(int leaveId, int cancelledBy = 0)
         {
             var leave = await _leaveRepository.GetByIdAsync(leaveId);
             if (leave == null) return false;
             leave.Status = "Cancelled";
             await _leaveRepository.UpdateAsync(leave);
+            await _auditLogService.LogAsync("Leave", leaveId, "Cancel", cancelledBy);
             return true;
         }
 
-        public async Task<IEnumerable<LeaveDTO>> GetByEmployeeIdAsync(int empId)
-        {
-            var leaves = await _leaveRepository.GetByEmployeeIdAsync(empId);
-            return _mapper.Map<IEnumerable<LeaveDTO>>(leaves);
-        }
+        public async Task<IEnumerable<LeaveDTO>> GetByEmployeeIdAsync(int empId) =>
+            _mapper.Map<IEnumerable<LeaveDTO>>(
+                await _leaveRepository.GetByEmployeeIdAsync(empId));
 
-        public async Task<IEnumerable<LeaveDTO>> GetPendingLeavesAsync()
-        {
-            var leaves = await _leaveRepository.GetPendingLeavesAsync();
-            return _mapper.Map<IEnumerable<LeaveDTO>>(leaves);
-        }
+        public async Task<IEnumerable<LeaveDTO>> GetPendingLeavesAsync() =>
+            _mapper.Map<IEnumerable<LeaveDTO>>(
+                await _leaveRepository.GetPendingLeavesAsync());
     }
 }

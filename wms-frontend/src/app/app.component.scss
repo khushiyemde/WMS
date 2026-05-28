@@ -1,0 +1,73 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+
+  min-height: 100%;
+
+  font-family:
+    "Segoe UI",
+    system-ui,
+    sans-serif;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(245, 230, 202, 0.55),
+      transparent 25%
+    ),
+
+    radial-gradient(
+      circle at bottom right,
+      rgba(215, 198, 169, 0.35),
+      transparent 25%
+    ),
+
+    linear-gradient(
+      135deg,
+      #f8f6f2 0%,
+      #f3ede4 45%,
+      #ebe3d5 100%
+    );
+
+  background-attachment: fixed;
+
+  color: #1b263b;
+
+  overflow-x: hidden;
+}
+
+/* GLOBAL MATERIAL IMPROVEMENTS */
+
+.mat-mdc-card {
+  border-radius: 24px !important;
+
+  overflow: hidden;
+}
+
+.mat-mdc-button-touch-target,
+.mat-mdc-icon-button {
+  border-radius: 14px !important;
+}
+
+/* SMOOTH SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background:
+    rgba(27, 38, 59, 0.22);
+
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background:
+    rgba(27, 38, 59, 0.38);
+}

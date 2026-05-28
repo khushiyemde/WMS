@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\khush\\Desktop\\WMS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|c:\\users\\khush\\desktop\\wms\\wms.api\\wms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|solutionrelative:wms.api\\wms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|c:\\users\\khush\\desktop\\wms\\wms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|solutionrelative:wms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -15,20 +11,44 @@
       "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\dtos\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|c:\\users\\khush\\desktop\\wms\\wms.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|solutionrelative:wms.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\dtos\\leavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\dtos\\leavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\wms.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\wms.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\dtos\\attendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\dtos\\attendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\dtos\\announcementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\dtos\\announcementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|c:\\users\\khush\\desktop\\wms\\wms.api\\controllers\\announcementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|solutionrelative:wms.api\\controllers\\announcementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\dtos\\announcementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\dtos\\announcementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|c:\\users\\khush\\desktop\\wms\\wms.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|solutionrelative:wms.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|c:\\users\\khush\\desktop\\wms\\wms.api\\wms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|solutionrelative:wms.api\\wms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\services\\interfaces\\iannouncementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,10 +75,6 @@
       "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\services\\interfaces\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|c:\\users\\khush\\desktop\\wms\\wms.application\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1D281138-1D3F-4D3E-AEF2-08AE802202DA}|WMS.Application\\WMS.Application.csproj|solutionrelative:wms.application\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|c:\\users\\khush\\desktop\\wms\\wms.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09308BC9-43EB-4A52-A241-44B5AD1D6CD8}|WMS.API\\WMS.API.csproj|solutionrelative:wms.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -82,56 +98,73 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "WMS.API",
-              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\WMS.API.csproj",
-              "RelativeDocumentMoniker": "WMS.API\\WMS.API.csproj",
-              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\WMS.API.csproj",
-              "RelativeToolTip": "WMS.API\\WMS.API.csproj",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "WMS.Application",
+              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\WMS.Application.csproj",
+              "RelativeDocumentMoniker": "WMS.Application\\WMS.Application.csproj",
+              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\WMS.Application.csproj",
+              "RelativeToolTip": "WMS.Application\\WMS.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-26T13:52:26.67Z",
+              "WhenOpened": "2026-05-26T14:23:56.183Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ProjectController.cs",
-              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\ProjectController.cs",
-              "RelativeDocumentMoniker": "WMS.API\\Controllers\\ProjectController.cs",
-              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\ProjectController.cs",
-              "RelativeToolTip": "WMS.API\\Controllers\\ProjectController.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwEMAAAAAAAAAAAAAAA==",
+              "Title": "LeaveDTO.cs",
+              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\LeaveDTO.cs",
+              "RelativeDocumentMoniker": "WMS.Application\\DTOs\\LeaveDTO.cs",
+              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\LeaveDTO.cs",
+              "RelativeToolTip": "WMS.Application\\DTOs\\LeaveDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T12:19:19.442Z",
+              "WhenOpened": "2026-05-26T14:16:56.253Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AnnouncementController.cs",
-              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\AnnouncementController.cs",
-              "RelativeDocumentMoniker": "WMS.API\\Controllers\\AnnouncementController.cs",
-              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\AnnouncementController.cs",
-              "RelativeToolTip": "WMS.API\\Controllers\\AnnouncementController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwCwAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "AttendanceDTO.cs",
+              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\AttendanceDTO.cs",
+              "RelativeDocumentMoniker": "WMS.Application\\DTOs\\AttendanceDTO.cs",
+              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\AttendanceDTO.cs",
+              "RelativeToolTip": "WMS.Application\\DTOs\\AttendanceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T11:45:43.378Z",
+              "WhenOpened": "2026-05-26T14:16:23.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\EmployeeDTO.cs",
+              "RelativeDocumentMoniker": "WMS.Application\\DTOs\\EmployeeDTO.cs",
+              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\EmployeeDTO.cs",
+              "RelativeToolTip": "WMS.Application\\DTOs\\EmployeeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T14:15:49.637Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Program.cs",
               "RelativeDocumentMoniker": "WMS.API\\Program.cs",
               "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Program.cs",
               "RelativeToolTip": "WMS.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T12:09:06.015Z",
               "EditorCaption": ""
@@ -144,48 +177,92 @@
               "RelativeDocumentMoniker": "WMS.Application\\DTOs\\AuthDTO.cs",
               "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\AuthDTO.cs",
               "RelativeToolTip": "WMS.Application\\DTOs\\AuthDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwCgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T12:16:16.624Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "ProjectDTO.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\ProjectDTO.cs",
               "RelativeDocumentMoniker": "WMS.Application\\DTOs\\ProjectDTO.cs",
               "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\ProjectDTO.cs",
               "RelativeToolTip": "WMS.Application\\DTOs\\ProjectDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T12:17:36.795Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnnouncementController.cs",
+              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\AnnouncementController.cs",
+              "RelativeDocumentMoniker": "WMS.API\\Controllers\\AnnouncementController.cs",
+              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\AnnouncementController.cs",
+              "RelativeToolTip": "WMS.API\\Controllers\\AnnouncementController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:45:43.378Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "DepartmentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\DepartmentDTO.cs",
+              "RelativeDocumentMoniker": "WMS.Application\\DTOs\\DepartmentDTO.cs",
+              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\DepartmentDTO.cs",
+              "RelativeToolTip": "WMS.Application\\DTOs\\DepartmentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T12:03:04.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "WMS.API\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "WMS.API\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T12:19:19.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WMS.API.csproj",
+              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\WMS.API.csproj",
+              "RelativeDocumentMoniker": "WMS.API\\WMS.API.csproj",
+              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\WMS.API.csproj",
+              "RelativeToolTip": "WMS.API\\WMS.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T13:52:26.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "AnnouncementDTO.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\AnnouncementDTO.cs",
               "RelativeDocumentMoniker": "WMS.Application\\DTOs\\AnnouncementDTO.cs",
               "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\AnnouncementDTO.cs",
               "RelativeToolTip": "WMS.Application\\DTOs\\AnnouncementDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T12:11:10.844Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "IAnnouncementService.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\Services\\Interfaces\\IAnnouncementService.cs",
               "RelativeDocumentMoniker": "WMS.Application\\Services\\Interfaces\\IAnnouncementService.cs",
@@ -193,12 +270,11 @@
               "RelativeToolTip": "WMS.Application\\Services\\Interfaces\\IAnnouncementService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T12:14:00.941Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T12:14:00.941Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "AnnouncementService.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\Services\\Implementations\\AnnouncementService.cs",
               "RelativeDocumentMoniker": "WMS.Application\\Services\\Implementations\\AnnouncementService.cs",
@@ -206,12 +282,11 @@
               "RelativeToolTip": "WMS.Application\\Services\\Implementations\\AnnouncementService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T12:14:43.13Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T12:14:43.13Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "IProjectService.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\Services\\Interfaces\\IProjectService.cs",
               "RelativeDocumentMoniker": "WMS.Application\\Services\\Interfaces\\IProjectService.cs",
@@ -219,12 +294,11 @@
               "RelativeToolTip": "WMS.Application\\Services\\Interfaces\\IProjectService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T12:20:37.55Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T12:20:37.55Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 15,
               "Title": "ProjectService.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\Services\\Implementations\\ProjectService.cs",
               "RelativeDocumentMoniker": "WMS.Application\\Services\\Implementations\\ProjectService.cs",
@@ -232,12 +306,11 @@
               "RelativeToolTip": "WMS.Application\\Services\\Implementations\\ProjectService.cs",
               "ViewState": "AgIAACAAAAAAAAAAAAA3wEAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T12:21:07.216Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T12:21:07.216Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 16,
               "Title": "DepartmentService.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\Services\\Implementations\\DepartmentService.cs",
               "RelativeDocumentMoniker": "WMS.Application\\Services\\Implementations\\DepartmentService.cs",
@@ -245,12 +318,11 @@
               "RelativeToolTip": "WMS.Application\\Services\\Implementations\\DepartmentService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T12:05:58.518Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T12:05:58.518Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 17,
               "Title": "IDepartmentService.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\Services\\Interfaces\\IDepartmentService.cs",
               "RelativeDocumentMoniker": "WMS.Application\\Services\\Interfaces\\IDepartmentService.cs",
@@ -258,25 +330,11 @@
               "RelativeToolTip": "WMS.Application\\Services\\Interfaces\\IDepartmentService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T12:05:32.465Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T12:05:32.465Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "DepartmentDTO.cs",
-              "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\DepartmentDTO.cs",
-              "RelativeDocumentMoniker": "WMS.Application\\DTOs\\DepartmentDTO.cs",
-              "ToolTip": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\DTOs\\DepartmentDTO.cs",
-              "RelativeToolTip": "WMS.Application\\DTOs\\DepartmentDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T12:03:04.627Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 19,
               "Title": "AttendanceService.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.Application\\Services\\Implementations\\AttendanceService.cs",
               "RelativeDocumentMoniker": "WMS.Application\\Services\\Implementations\\AttendanceService.cs",
@@ -284,12 +342,11 @@
               "RelativeToolTip": "WMS.Application\\Services\\Implementations\\AttendanceService.cs",
               "ViewState": "AgIAABoAAAAAAAAAAAAUwDAAAAB1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T11:47:48.58Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T11:47:48.58Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 18,
               "Title": "DepartmentController.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\DepartmentController.cs",
               "RelativeDocumentMoniker": "WMS.API\\Controllers\\DepartmentController.cs",
@@ -297,12 +354,11 @@
               "RelativeToolTip": "WMS.API\\Controllers\\DepartmentController.cs",
               "ViewState": "AgIAACsAAAAAAAAAAAAswFEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T11:46:27.086Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T11:46:27.086Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 20,
               "Title": "EmployeeController.cs",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\Controllers\\EmployeeController.cs",
               "RelativeDocumentMoniker": "WMS.API\\Controllers\\EmployeeController.cs",
@@ -310,12 +366,11 @@
               "RelativeToolTip": "WMS.API\\Controllers\\EmployeeController.cs",
               "ViewState": "AgIAAE0AAAAAAAAAAAAswF0AAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T11:42:39.744Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T11:42:39.744Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 21,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\khush\\Desktop\\WMS\\WMS.API\\appsettings.json",
               "RelativeDocumentMoniker": "WMS.API\\appsettings.json",
@@ -323,8 +378,7 @@
               "RelativeToolTip": "WMS.API\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-26T11:35:26.969Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T11:35:26.969Z"
             }
           ]
         }

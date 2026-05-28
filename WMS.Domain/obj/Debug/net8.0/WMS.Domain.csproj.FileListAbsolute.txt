@@ -10,3 +10,4 @@ C:\Users\khush\desktop\WMS\WMS.Domain\obj\Debug\net8.0\WMS.Domain.dll
 C:\Users\khush\desktop\WMS\WMS.Domain\obj\Debug\net8.0\refint\WMS.Domain.dll
 C:\Users\khush\desktop\WMS\WMS.Domain\obj\Debug\net8.0\WMS.Domain.pdb
 C:\Users\khush\desktop\WMS\WMS.Domain\obj\Debug\net8.0\ref\WMS.Domain.dll
+C:\Users\khush\desktop\WMS\WMS.Domain\obj\Debug\net8.0\WMS.Domain.sourcelink.json

@@ -15,3 +15,4 @@ C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\refint\WMS.Infras
 C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.pdb
 C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.genruntimeconfig.cache
 C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\ref\WMS.Infrastructure.dll
+C:\Users\khush\desktop\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.sourcelink.json
