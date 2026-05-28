@@ -1,0 +1,39 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'windows-latest'
+
+steps:
+
+- task: UseDotNet@2
+  inputs:
+    packageType: 'sdk'
+    version: '8.x'
+
+- script: dotnet restore WMS.sln
+  displayName: 'Restore Packages'
+
+- script: dotnet build WMS.sln --configuration Release
+  displayName: 'Build Solution'
+
+- script: dotnet test WMS.Tests/WMS.Tests.csproj --configuration Release
+  displayName: 'Run Tests'
+
+- script: dotnet publish WMS.API/WMS.API.csproj -c Release -o $(Build.ArtifactStagingDirectory)/publish
+  displayName: 'Publish API'
+
+- task: ArchiveFiles@2
+  inputs:
+    rootFolderOrFile: '$(Build.ArtifactStagingDirectory)/publish'
+    includeRootFolder: false
+    archiveType: 'zip'
+    archiveFile: '$(Build.ArtifactStagingDirectory)/wms-api.zip'
+    replaceExistingArchive: true
+
+- task: AzureWebApp@1
+  inputs:
+    azureSubscription: 'Azure for Students'
+    appType: 'webApp'
+    appName: 'wms-api'
+    package: '$(Build.ArtifactStagingDirectory)/wms-api.zip'
