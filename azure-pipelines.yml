@@ -2,14 +2,16 @@ trigger:
 - main
 
 pool:
-  vmImage: 'windows-latest'
+  vmImage: 'ubuntu-latest'
 
 steps:
 
+# ─── BACKEND (.NET API) ───────────────────────────────────────
 - task: UseDotNet@2
   inputs:
     packageType: 'sdk'
     version: '8.x'
+  displayName: 'Install .NET SDK'
 
 - script: dotnet restore WMS.sln
   displayName: 'Restore Packages'
@@ -34,6 +36,26 @@ steps:
 - task: AzureWebApp@1
   inputs:
     azureSubscription: 'Azure for Students'
-    appType: 'webApp'
+    appType: 'webAppLinux'
     appName: 'wms-api'
     package: '$(Build.ArtifactStagingDirectory)/wms-api.zip'
+
+# ─── FRONTEND (Angular) ───────────────────────────────────────
+- task: NodeTool@0
+  inputs:
+    versionSpec: '20.x'
+  displayName: 'Install Node.js'
+
+- script: |
+    cd wms-frontend
+    npm install
+    npx ng build --configuration production
+  displayName: 'Build Angular App'
+
+- task: AzureWebApp@1
+  inputs:
+    azureSubscription: 'Azure for Students'
+    appType: 'webAppLinux'
+    appName: 'wms-frontend1'
+    package: 'wms-frontend/dist/wms-frontend/browser'
+    startUpCommand: 'npx serve -s . -l 8080'
