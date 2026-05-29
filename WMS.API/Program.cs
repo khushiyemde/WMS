@@ -69,7 +69,8 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowAngular", policy =>
         policy.WithOrigins(
             "http://localhost:4200",
-            "https://musical-snickerdoodle-a60ada.netlify.app"
+            "https://musical-snickerdoodle-a60ada.netlify.app",
+             "https://wms-frontend1-d6gdf0hmdseehdah.southeastasia-01.azurewebsites.net"
         )
         .AllowAnyHeader()
         .AllowAnyMethod());
