@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "QA47VlyQdJg=",
+  "dgSpecHash": "IEil71j3aKU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Infrastructure\\WMS.Infrastructure.csproj",
+  "projectFilePath": "C:\\Users\\khush\\desktop\\wms\\WMS.Infrastructure\\WMS.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\khush\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\khush\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",

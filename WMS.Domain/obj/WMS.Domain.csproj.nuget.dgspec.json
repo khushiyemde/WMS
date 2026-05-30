@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj": {}
+    "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj": {
+    "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj",
         "projectName": "WMS.Domain",
-        "projectPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj",
+        "projectPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj",
         "packagesPath": "C:\\Users\\khush\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\obj\\",
+        "outputPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

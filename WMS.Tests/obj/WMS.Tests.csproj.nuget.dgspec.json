@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\khush\\desktop\\WMS\\WMS.Tests\\WMS.Tests.csproj": {}
+    "C:\\Users\\khush\\desktop\\wms\\WMS.Tests\\WMS.Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\khush\\desktop\\WMS\\WMS.Application\\WMS.Application.csproj": {
+    "C:\\Users\\khush\\desktop\\wms\\WMS.Application\\WMS.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\khush\\desktop\\WMS\\WMS.Application\\WMS.Application.csproj",
+        "projectUniqueName": "C:\\Users\\khush\\desktop\\wms\\WMS.Application\\WMS.Application.csproj",
         "projectName": "WMS.Application",
-        "projectPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Application\\WMS.Application.csproj",
+        "projectPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Application\\WMS.Application.csproj",
         "packagesPath": "C:\\Users\\khush\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Application\\obj\\",
+        "outputPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,11 +33,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj": {
-                "projectPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj"
+              "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj": {
+                "projectPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj"
               },
-              "C:\\Users\\khush\\desktop\\WMS\\WMS.Infrastructure\\WMS.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Infrastructure\\WMS.Infrastructure.csproj"
+              "C:\\Users\\khush\\desktop\\wms\\WMS.Infrastructure\\WMS.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Infrastructure\\WMS.Infrastructure.csproj"
               }
             }
           }
@@ -115,14 +115,14 @@
         }
       }
     },
-    "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj": {
+    "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj",
         "projectName": "WMS.Domain",
-        "projectPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj",
+        "projectPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj",
         "packagesPath": "C:\\Users\\khush\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\obj\\",
+        "outputPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -195,14 +195,14 @@
         }
       }
     },
-    "C:\\Users\\khush\\desktop\\WMS\\WMS.Infrastructure\\WMS.Infrastructure.csproj": {
+    "C:\\Users\\khush\\desktop\\wms\\WMS.Infrastructure\\WMS.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\khush\\desktop\\WMS\\WMS.Infrastructure\\WMS.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\khush\\desktop\\wms\\WMS.Infrastructure\\WMS.Infrastructure.csproj",
         "projectName": "WMS.Infrastructure",
-        "projectPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Infrastructure\\WMS.Infrastructure.csproj",
+        "projectPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Infrastructure\\WMS.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\khush\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -224,8 +224,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj": {
-                "projectPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Domain\\WMS.Domain.csproj"
+              "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj": {
+                "projectPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Domain\\WMS.Domain.csproj"
               }
             }
           }
@@ -283,14 +283,14 @@
         }
       }
     },
-    "C:\\Users\\khush\\desktop\\WMS\\WMS.Tests\\WMS.Tests.csproj": {
+    "C:\\Users\\khush\\desktop\\wms\\WMS.Tests\\WMS.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\khush\\desktop\\WMS\\WMS.Tests\\WMS.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\khush\\desktop\\wms\\WMS.Tests\\WMS.Tests.csproj",
         "projectName": "WMS.Tests",
-        "projectPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Tests\\WMS.Tests.csproj",
+        "projectPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Tests\\WMS.Tests.csproj",
         "packagesPath": "C:\\Users\\khush\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Tests\\obj\\",
+        "outputPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -312,8 +312,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\khush\\desktop\\WMS\\WMS.Application\\WMS.Application.csproj": {
-                "projectPath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Application\\WMS.Application.csproj"
+              "C:\\Users\\khush\\desktop\\wms\\WMS.Application\\WMS.Application.csproj": {
+                "projectPath": "C:\\Users\\khush\\desktop\\wms\\WMS.Application\\WMS.Application.csproj"
               }
             }
           }

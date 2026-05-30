@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "y1YMxyAFszg=",
+  "dgSpecHash": "K+36NI7aAz0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\khush\\desktop\\WMS\\WMS.Tests\\WMS.Tests.csproj",
+  "projectFilePath": "C:\\Users\\khush\\desktop\\wms\\WMS.Tests\\WMS.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\khush\\.nuget\\packages\\automapper\\12.0.0\\automapper.12.0.0.nupkg.sha512",
     "C:\\Users\\khush\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.0\\automapper.extensions.microsoft.dependencyinjection.12.0.0.nupkg.sha512",
