@@ -1,6 +1,6 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import { AuthGuard } from './core/guards/auth.guard';
+import { authGuard } from './core/guards/auth.guard';
 import { LoginComponent } from './features/auth/login/login.component';
 import { MainLayoutComponent } from './layout/main-layout/main-layout.component';
 import { DashboardComponent } from './features/dashboard/dashboard.component';
@@ -11,21 +11,28 @@ import { LeaveComponent } from './features/leave/leave.component';
 import { ProjectsComponent } from './features/projects/projects.component';
 import { AnnouncementsComponent } from './features/announcements/announcements.component';
 import { ReportsComponent } from './features/reports/reports.component';
+import { AuditLogComponent } from './features/audit-logs/audit-log/audit-log.component';
 
 const routes: Routes = [
   { path: 'login', component: LoginComponent },
   {
-    path: '', component: MainLayoutComponent, canActivate: [AuthGuard],
+    path: '', component: MainLayoutComponent, canActivate: [authGuard],
     children: [
       { path: '', redirectTo: 'dashboard', pathMatch: 'full' },
       { path: 'dashboard',      component: DashboardComponent },
-      { path: 'employees',      component: EmployeesComponent,     canActivate: [AuthGuard], data: { roles: ['Admin','Manager'] } },
-      { path: 'departments',    component: DepartmentsComponent,   canActivate: [AuthGuard], data: { roles: ['Admin'] } },
+      { path: 'employees',      component: EmployeesComponent,     canActivate: [authGuard], data: { roles: ['Admin','Manager'] } },
+      { path: 'departments',    component: DepartmentsComponent,   canActivate: [authGuard], data: { roles: ['Admin'] } },
       { path: 'attendance',     component: AttendanceComponent },
       { path: 'leave',          component: LeaveComponent },
       { path: 'projects',       component: ProjectsComponent },
       { path: 'announcements',  component: AnnouncementsComponent },
-      { path: 'reports',        component: ReportsComponent,       canActivate: [AuthGuard], data: { roles: ['Admin','Manager'] } },
+      { path: 'reports',        component: ReportsComponent,       canActivate: [authGuard], data: { roles: ['Admin','Manager'] } },
+      {
+        path: 'audit-logs',
+        component: AuditLogComponent,
+        canActivate: [authGuard],
+        data: { roles: ['Admin', 'Manager'] }
+      },
     ]
   },
   { path: '**', redirectTo: 'login' }

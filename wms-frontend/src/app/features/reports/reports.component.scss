@@ -1,0 +1,65 @@
+.title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a237e;
+  margin-bottom: 24px;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.report-card {
+  padding: 24px;
+  text-align: center;
+  border-radius: 16px;
+}
+
+.report-card mat-icon {
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+  color: #3f51b5;
+}
+
+.report-card h3 {
+  margin: 16px 0;
+}
+
+.employee-select {
+  width: 320px;
+  margin-bottom: 24px;
+}
+
+.employee-select {
+  width: 320px;
+  margin-bottom: 24px;
+}
+
+/* Selected value */
+::ng-deep .mat-mdc-select-value-text {
+  color: #1f2937 !important;
+}
+
+/* Floating label */
+::ng-deep .mdc-floating-label {
+  color: #374151 !important;
+}
+
+/* Dropdown options */
+::ng-deep .mat-mdc-option {
+  color: #1f2937 !important;
+}
+
+/* Hovered option */
+::ng-deep .mat-mdc-option:hover {
+  color: #111827 !important;
+}
+
+/* Selected option */
+::ng-deep .mat-mdc-option.mdc-list-item--selected {
+  color: #1a237e !important;
+  font-weight: 600;
+}

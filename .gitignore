@@ -7,3 +7,21 @@ dist/
 
 *.user
 *.suo
+
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Node
+node_modules/
+
+# Angular build
+dist/
+
+# Logs
+*.log

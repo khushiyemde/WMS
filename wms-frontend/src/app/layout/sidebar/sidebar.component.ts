@@ -84,6 +84,20 @@ import { AuthService } from '../../core/services/auth.service';
           <mat-icon matListItemIcon>campaign</mat-icon><span matListItemTitle>Announcements</span>
         </a>
         <ng-container *ngIf="isAdminOrManager">
+
+          <a mat-list-item routerLink="/audit-logs" routerLinkActive="active-link">
+            <mat-icon matListItemIcon>history</mat-icon>
+            <span matListItemTitle>Audit Logs</span>
+          </a>
+
+          <a mat-list-item routerLink="/reports" routerLinkActive="active-link">
+            <mat-icon matListItemIcon>assessment</mat-icon>
+            <span matListItemTitle>Reports</span>
+          </a>
+
+        </ng-container>
+        
+        <ng-container *ngIf="isAdminOrManager">
           <mat-divider></mat-divider>
           <a mat-list-item routerLink="/employees" routerLinkActive="active-link">
             <mat-icon matListItemIcon>people</mat-icon><span matListItemTitle>Employees</span>

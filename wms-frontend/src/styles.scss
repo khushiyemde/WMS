@@ -5,7 +5,7 @@
   --prussian-blue: #1b263b;
   --dusk-blue:     #415a77;
   --dusty-denim:   #778da9;
-  --alabaster:     #e0e1dd;
+  --alabaster:     #e1dedd;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -14,4 +14,30 @@ body { font-family: Roboto, sans-serif; background: var(--alabaster); }
 .mat-toolbar.mat-primary {
   background: var(--prussian-blue) !important;
   color: var(--alabaster) !important;
+}
+
+/* Reports employee dropdown */
+
+.mat-mdc-select-value-text {
+  color: #1f2937 !important;
+}
+
+.mdc-floating-label {
+  color: #1f2937 !important;
+}
+
+.mat-mdc-option {
+  color: #1f2937 !important;
+}
+
+.mat-mdc-option .mdc-list-item__primary-text {
+  color: #1f2937 !important;
+}
+
+.cdk-overlay-pane .mat-mdc-option {
+  color: #1f2937 !important;
+}
+
+.cdk-overlay-pane .mdc-list-item__primary-text {
+  color: #1f2937 !important;
 }

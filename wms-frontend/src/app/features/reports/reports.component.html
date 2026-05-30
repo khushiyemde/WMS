@@ -1,1 +1,88 @@
-<p>reports works!</p>
+<mat-form-field appearance="outline" class="employee-select">
+
+  <mat-label>Select Employee</mat-label>
+
+  <mat-select [(value)]="selectedEmployeeId">
+
+    <mat-option
+      *ngFor="let emp of employees"
+      [value]="emp.employeeId">
+
+      {{ emp.firstName }} {{ emp.lastName }}
+
+    </mat-option>
+
+  </mat-select>
+
+</mat-form-field>
+
+<h1 class="title">
+  Reports
+</h1>
+
+<div class="report-grid">
+
+  <mat-card class="report-card">
+
+    <mat-icon>
+      people
+    </mat-icon>
+
+    <h3>
+      Employee Report
+    </h3>
+
+    <button
+      mat-raised-button
+      color="primary"
+      (click)="downloadEmployeeReport()">
+
+      Download PDF
+
+    </button>
+
+  </mat-card>
+
+  <mat-card class="report-card">
+
+    <mat-icon>
+      access_time
+    </mat-icon>
+
+    <h3>
+      Attendance Report
+    </h3>
+
+    <button
+      mat-raised-button
+      color="primary"
+      (click)="downloadAttendanceReport()">
+
+      Download PDF
+
+    </button>
+
+  </mat-card>
+
+  <mat-card class="report-card">
+
+    <mat-icon>
+      event_busy
+    </mat-icon>
+
+    <h3>
+      Leave Report
+    </h3>
+
+    <button
+      mat-raised-button
+      color="primary"
+      (click)="downloadLeaveReport()">
+
+      Download PDF
+
+    </button>
+
+  </mat-card>
+
+</div>

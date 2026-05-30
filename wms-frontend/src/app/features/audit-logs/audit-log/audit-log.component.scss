@@ -1,0 +1,87 @@
+.audit-page {
+  padding: 24px;
+}
+
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.page-header p {
+  margin-top: 6px;
+  color: #666;
+}
+
+.audit-table {
+  width: 100%;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.mat-mdc-header-row {
+  font-weight: 600;
+}
+
+.mat-mdc-row:hover {
+  background: rgba(0, 0, 0, 0.03);
+  transition: 0.2s;
+}
+
+.mat-mdc-cell,
+.mat-mdc-header-cell {
+  padding: 14px;
+}
+
+.action-chip {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.login {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.apply {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.approve {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.reject {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.mat-mdc-header-row {
+  background: #f8fafc;
+}
+
+.mat-mdc-header-cell {
+  font-weight: 700;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.active-filter {
+  background: #070e34 !important;
+  color: white !important;
+}
